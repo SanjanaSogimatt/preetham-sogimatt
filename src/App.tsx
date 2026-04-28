@@ -16,7 +16,7 @@ const MAIN_PROJECTS = [
   {
     title: 'BlueVerse India',
     category: 'Brand Introduction',
-    image: 'https://media.licdn.com/dms/image/C4D0BAQG7Zk_I_w_x_g/company-logo_200_200/0/1631313417349?e=2147483647&v=beta&t=H-W9i6n1yR0v9Q3QvF0Qv5Qv5Qv5Qv5Qv5Qv5Qv5Qv5',
+    image: '/images/blueverse.jpg',
     color: '#00F0FF',
     link: 'https://www.blueverseindia.com/',
     description: 'My very first project from a friend\'s referral! A brand introduction for BlueVerse India, a sustainable, technology-driven automated vehicle washing solutions company.',
